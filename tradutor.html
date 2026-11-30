@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1, initial-scale=1.0">
+    <title>Altera conteúdo pelo id</title>
+</head>
+
+<body>
+    <script>function mFuncao() {
+        var x = document.getElementById("paragrafo");
+        x.innerHTML = "Hello!"
+        }
+    </script>
+    <p id="paragrafo">Olá!</p>
+    <button type="button" onclick="mFuncao();"> Translate</button>
+</body>
+
+</html>
